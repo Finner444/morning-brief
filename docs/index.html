@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Morning brief</title>
+<meta name="claude:search" content="Dashboard for a daily top-three economics and markets news briefing. A sun rises along a track as five steps run (fetch feeds, rank, write, phone, Alexa), then the three stories appear, with a history of earlier days and a time-lapse button. Shows clearly labelled sample data until real briefings exist.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#eef2f8;--pan:#fff;--ink:#1c2541;--mute:#566684;--line:#cfd8e6;--sun:#b85d10;--ok:#1b7d52;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--pan:#161f36;--ink:#e8eef9;--mute:#9aa9c4;--line:#2a3752;--sun:#f5b25c;--ok:#58d49b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--pan:#161f36;--ink:#e8eef9;--mute:#9aa9c4;--line:#2a3752;--sun:#f5b25c;--ok:#58d49b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-rounded,"Avenir Next","Segoe UI Variable",system-ui,sans-serif}
+.sky{position:relative;height:230px;background:linear-gradient(#10172e,#1d2b5a 48%,#a85a2c);color:#fff;overflow:hidden}
+.sky::before{content:"";position:absolute;inset:0;background:#070b1a;opacity:calc(1 - var(--p,0));transition:opacity .8s}
+.sky .in{position:relative;max-width:880px;margin:0 auto;padding:18px 16px}
+.sky .date{margin:0;font-size:15px;opacity:.9}
+.clock{margin:2px 0 0;font-size:clamp(56px,16vw,104px);line-height:1;font-weight:200;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+#sun{position:absolute;bottom:26px;left:calc(var(--x,2%) - 17px);width:34px;height:34px;border-radius:50%;background:#ffd69a;box-shadow:0 0 44px 16px rgba(255,190,110,.55);transition:left .8s ease}
+.ground{position:absolute;left:0;right:0;bottom:0;height:26px;background:#0a0f1f}
+main{max-width:880px;margin:0 auto;padding:0 16px 56px}
+.pipe{display:flex;list-style:none;margin:0;padding:14px 0 0}
+.pipe li{flex:1;text-align:center;font-size:14px;color:var(--mute)}
+.pipe li::before{content:"";display:block;width:12px;height:12px;margin:0 auto 6px;border-radius:50%;border:2px solid var(--line);background:var(--bg)}
+.pipe li.act{color:var(--ink);font-weight:600}.pipe li.act::before{border-color:var(--sun);background:var(--sun);animation:pulse 1s infinite}
+.pipe li.done{color:var(--ink)}.pipe li.done::before{border-color:var(--ok);background:var(--ok)}
+@keyframes pulse{50%{box-shadow:0 0 0 7px transparent;box-shadow:0 0 0 7px color-mix(in srgb,var(--sun) 30%,transparent)}}
+#now{min-height:1.6em;margin:12px 0 0;color:var(--mute);font-size:15px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 6px}
+button{font:inherit;font-size:14px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--pan);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--sun)}button:disabled{opacity:.5;cursor:default}
+#mode{font-size:14px;color:var(--mute);margin:0 0 0 auto}
+h2{font-size:20px;margin:30px 0 4px;font-weight:600}
+.story{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;padding:16px 0;border-top:1px solid var(--line);animation:rise .5s both}
+.story .n{font-size:34px;font-weight:200;line-height:1;color:var(--sun)}
+.story h3{margin:0;font-size:19px;line-height:1.3}
+.story p{margin:4px 0 0;max-width:68ch}.story .src{font-size:14px;color:var(--mute)}.story .w{color:var(--sun);font-weight:600}
+.story a{color:var(--ink);font-size:14px}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+#days{list-style:none;margin:0;padding:0}
+#days>li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+#days time{font-size:14px;color:var(--mute)}
+#days ol{margin:0;padding-left:18px}#days ol li{margin:0 0 2px;font-size:15px}
+#days>li.in{animation:rise .6s both}
+@media(max-width:520px){.pipe li{font-size:12px}#days>li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="sky" id="sky"><div class="in"><p class="date" id="date">&nbsp;</p><p class="clock" id="clock">00:00:00</p></div><div id="sun"></div><div class="ground"></div></div>
+<main>
+<ol class="pipe" id="pipe"><li>Fetch</li><li>Rank</li><li>Write</li><li>Phone</li><li>Alexa</li></ol>
+<p id="now">Waiting for the next run.</p>
+<div class="bar"><button id="replay">Replay today’s run</button><button id="lapse">Watch the time-lapse</button><p id="mode"></p></div>
+<h2>Today’s three</h2>
+<section id="today"></section>
+<h2>Earlier days</h2>
+<ul id="days"></ul>
+</main>
+<script>
+const $=s=>document.querySelector(s),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const NOW=[r=>`Reading ${r.feeds_total} feeds and finding ${r.items} fresh items`,
+ r=>`Scoring and removing repeats, leaving ${r.candidates} candidates`,
+ r=>'Picking three by score and rewriting each one to be read aloud',
+ r=>r.phone==='failed'?'The phone push failed, so check the run log':'Phone: '+r.phone,
+ r=>'Alexa feed '+r.alexa+'. She reads it when you say good morning.'];
+const fmt=(d,short)=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',short?{weekday:'short',day:'numeric',month:'short'}:{weekday:'long',day:'numeric',month:'long'});
+const hms=s=>[s/3600|0,s/60%60|0,s%60].map(n=>String(n).padStart(2,'0')).join(':');
+const secs=a=>{const [h,m]=a.split(':');return h*3600+m*60+2};
+function sample(){
+ const P=[[['UK inflation eases, rate-cut hopes grow','The Economist'],['FTSE 100 ends the week higher','BBC Business'],['Why energy costs still shape growth','Dieter Helm']],
+ [['Chancellor’s plans and the gilt market','The Economist'],['Sterling steadies ahead of data','Guardian Stock markets'],['Productivity: the weekly view','David Smith']],
+ [['Central banks split on the next move','The Economist'],['Retail sales surprise to the upside','BBC Economy'],['Tariff talks rattle exporters','The Economist']],
+ [['Wage growth slows again','BBC Economy'],['Oil slips as stocks build','Guardian Business'],['Regulation and infrastructure costs','Dieter Helm']],
+ [['Growth forecasts revised up','The Economist'],['Markets wobble on bond yields','Guardian Stock markets'],['Where the UK economy goes next','David Smith']]];
+ return P.map((d,i)=>{const t=new Date();t.setDate(t.getDate()-i);return {date:t.toISOString().slice(0,10),
+  run:{at:'06:4'+(i%5),feeds_ok:10,feeds_total:11,items:80+i*7,candidates:12,method:'rule-based',phone:'sent to phone',alexa:'updated'},
+  stories:d.map(([h,s],j)=>({rank:j+1,headline:'Sample: '+h,source:s,watched:/Helm|Smith/.test(s),link:'#',spoken:'Sample text. Once your pipeline has run, a summary of about forty words, written to be read aloud, appears here.'}))}});}
+async function load(){try{const r=await fetch('data/history.json',{cache:'no-store'});if(!r.ok)throw 0;const h=await r.json();if(!h.length)throw 0;return [h,true]}catch(e){return [sample(),false]}}
+const card=s=>`<article class="story"><span class="n">${s.rank}</span><div><h3>${esc(s.headline)}</h3><p class="src">${esc(s.source)}${s.watched?' <span class="w">from a writer you follow</span>':''}</p><p>${esc(s.spoken)}</p>${/^https?:/.test(s.link)?`<a href="${esc(s.link)}" target="_blank" rel="noopener">Read the piece</a>`:''}</div></article>`;
+const row=(d,fresh)=>`<li class="${fresh?'in':''}"><time>${fmt(d.date,1)}</time><ol>${d.stories.map(s=>`<li>${esc(s.headline)}</li>`).join('')}</ol></li>`;
+let days=[],busy=false;
+async function run(d,speed=1){
+ const li=[...document.querySelectorAll('#pipe li')];li.forEach(x=>x.className='');
+ $('#date').textContent=fmt(d.date);$('#today').innerHTML='';$('#sky').style.setProperty('--p',0);$('#sky').style.setProperty('--x','2%');
+ let t=secs(d.run.at);const gap=[6,2,9,3,1];
+ for(let i=0;i<5;i++){
+  li[i].className='act';$('#clock').textContent=hms(t);$('#now').textContent=NOW[i](d.run);
+  $('#sky').style.setProperty('--p',(i+1)/5);$('#sky').style.setProperty('--x',(i*20+10)+'%');
+  await sleep(900*speed);t+=gap[i];li[i].className='done';
+ }
+ $('#clock').textContent=hms(t);$('#today').innerHTML=d.stories.map(card).join('');
+}
+async function guard(fn){if(busy)return;busy=true;$('#replay').disabled=$('#lapse').disabled=true;await fn();busy=false;$('#replay').disabled=$('#lapse').disabled=false}
+async function init(){
+ const [h,live]=await load();days=h;
+ $('#mode').textContent=live?'Live data from your latest runs.':'Sample data. Real headlines appear after your first scheduled run.';
+ $('#days').innerHTML=days.slice(1).map(d=>row(d)).join('');
+ $('#replay').onclick=()=>guard(()=>run(days[0]));
+ $('#lapse').onclick=()=>guard(async()=>{$('#days').innerHTML='';
+  for(const d of [...days].reverse()){await run(d,.3);$('#days').insertAdjacentHTML('afterbegin',row(d,1));await sleep(500)}
+  await sleep(900);$('#days').innerHTML=days.slice(1).map(d=>row(d)).join('')});
+ guard(()=>run(days[0]));
+}
+init();
+</script>
+</body>
+</html>
