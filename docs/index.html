@@ -79,7 +79,7 @@ function sample(){
   run:{at:'06:4'+(i%5),feeds_ok:10,feeds_total:11,items:80+i*7,candidates:12,method:'rule-based',phone:'sent to phone',alexa:'updated'},
   stories:d.map(([h,s],j)=>({rank:j+1,headline:'Sample: '+h,source:s,watched:/Helm|Smith/.test(s),link:'#',spoken:'Sample text. Once your pipeline has run, a summary of about forty words, written to be read aloud, appears here.'}))}});}
 async function load(){try{const r=await fetch('data/history.json',{cache:'no-store'});if(!r.ok)throw 0;const h=await r.json();if(!h.length)throw 0;return [h,true]}catch(e){return [sample(),false]}}
-const card=s=>`<article class="story"><span class="n">${s.rank}</span><div><h3>${esc(s.headline)}</h3><p class="src">${esc(s.source)}${s.watched?' <span class="w">from a writer you follow</span>':''}</p><p>${esc(s.spoken)}</p>${/^https?:/.test(s.link)?`<a href="${esc(s.link)}" target="_blank" rel="noopener">Read the piece</a>`:''}</div></article>`;
+const card=s=>`<article class="story"><span class="n">${s.rank}</span><div><h3>${esc(s.headline)}</h3><p class="src">${esc(s.source)}${s.watched?' <span class="w">from a writer you follow</span>':''}</p>${(s.lines&&s.lines.length?s.lines:[s.spoken]).map(l=>`<p>${esc(l)}</p>`).join('')}${/^https?:/.test(s.link)?`<a href="${esc(s.link)}" target="_blank" rel="noopener">Read the piece</a>`:''}</div></article>`;
 const row=(d,fresh)=>`<li class="${fresh?'in':''}"><time>${fmt(d.date,1)}</time><ol>${d.stories.map(s=>`<li>${esc(s.headline)}</li>`).join('')}</ol></li>`;
 let days=[],busy=false;
 async function run(d,speed=1){
