@@ -118,21 +118,71 @@ def short(title, n=110):
     return title if len(title) <= n else title[:n].rsplit(" ", 1)[0] + "..."
 
 
-def write_spoken(c, limit=48):
-    """Headline plus as many whole teaser sentences as fit in about 48 words."""
-    head = speakable(c["title"]).rstrip(".!? ") + "."
-    out, words = [head], len(head.split())
-    sents = [x for x in re.split(r"(?<=[.!?])\s+", speakable(c["summary"])) if x]
-    for x in sents:
-        if x.lower().startswith(c["title"].lower()[:30]):
+# Free-to-read sites whose article pages we may read to find key figures.
+# Paywalled sites (The Economist, The Times) are never fetched: for those only the public teaser is used.
+FREE_SITES = ("bbc.co.uk", "bbc.com", "theguardian.com", "economicsuk.com", "dieterhelm.co.uk")
+FIG = re.compile(r"(?:[£$€]\s?\d[\d.,]*\s?(?:bn|m|k|tn|billion|million|trillion)?\b|\d[\d.,]*\s?(?:%|per cent|percent|bn|billion|million|trillion|basis points|bps|percentage points)(?!\w)|\b\d{1,3}(?:,\d{3})+\b|\b\d+\.\d+\b)", re.I)
+
+
+def fetch_article(url):
+    host = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+    if not host.endswith(FREE_SITES):
+        return []
+    try:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=15)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  ! article page {host}: {e}")
+        return []
+    paras = [clean(p, 600) for p in re.findall(r"<p[^>]*>(.*?)</p>", r.text, re.S)]
+    return [p for p in paras if len(p) > 60 and p.count(" ") > 8][:14]
+
+
+def sentences(text):
+    return [x.strip() for x in re.split(r"(?<=[.!?])\s+(?=[A-Z“\"£$€0-9])", text) if len(x.split()) >= 5]
+
+
+def wordset(x):
+    return set(re.findall(r"[a-z0-9]+", x.lower()))
+
+
+def clip(x, n=28):
+    """Keep a sentence short; if it has to be cut, keep the part around its first figure."""
+    w = x.split()
+    if len(w) <= n:
+        return x
+    m = FIG.search(x)
+    a = max(0, len(x[: m.start()].split()) - 10) if m else 0
+    out = " ".join(w[a : a + n]).rstrip(",;:")
+    out = out[0].upper() + out[1:]
+    return out if out.endswith((".", "!", "?")) else out + "."
+
+
+def summarise(c, body):
+    """1-3 short lines: a lead line, then the sentences carrying the key figures."""
+    tw = wordset(c["title"])
+    uniq, seen_w = [], []
+    for x in sentences(c["summary"]) + [x for p in body for x in sentences(p)]:
+        xw = wordset(x)
+        if any(len(xw & o) / max(1, len(xw | o)) > 0.6 for o in seen_w):
             continue
-        if words + len(x.split()) > limit:
-            break
-        out.append(x)
-        words += len(x.split())
-    if len(out) == 1 and sents:  # first sentence too long: clip it at a word boundary
-        out.append(" ".join(sents[0].split()[: max(0, limit - words)]).rstrip(",;:") + ".")
-    return " ".join(out)
+        seen_w.append(xw)
+        uniq.append(x)
+    lead = next((x for x in uniq if len(wordset(x) & tw) / max(1, len(tw)) < 0.7), None)
+    rest = [x for x in uniq if x is not lead]
+
+    def fscore(ix):
+        i, x = ix
+        figs = len(FIG.findall(x))
+        return min(figs, 3) * 2 + len(wordset(x) & tw) * 0.3 - i * 0.05 if figs else -1
+
+    facts = sorted((ix for ix in enumerate(rest) if fscore(ix) > 0), key=fscore, reverse=True)[:2]
+    lines = ([clip(lead)] if lead else []) + [clip(x) for _, x in sorted(facts)]
+    return (lines or [clip(uniq[0])] if uniq else [])[:3]
+
+
+def write_spoken(c, lines):
+    return " ".join([speakable(c["title"]).rstrip(".!? ") + "."] + [speakable(x) for x in lines])
 
 
 def choose(cands):
@@ -162,7 +212,7 @@ def push_phone(stories, label, url):
     if not topic:
         return "skipped: no NTFY_TOPIC"
     try:
-        body = "\n".join(f"{s['rank']}. {s['headline']}" for s in stories)
+        body = "\n\n".join(f"{s['rank']}. {s['headline']}\n" + "\n".join(s["lines"]) for s in stories)[:3800]
         r = requests.post("https://ntfy.sh", timeout=20, json={
             "topic": topic, "title": f"Morning brief, {label}", "message": body,
             "tags": ["newspaper"], **({"click": url} if url else {})})
@@ -186,15 +236,18 @@ def main():
     print("1/5 Fetching feeds")
     items, ok, failed = fetch_all()
     print("2/5 Ranking")
-    seen = {s["link"] for h in hist[:14] for s in h["stories"]}  # history is newest-first
+    seen = {s["link"] for h in hist[:14] if h["date"] != today for s in h["stories"]}  # newest-first
     cands = pick_candidates(items, seen)
     if len(cands) < 3:
         print("Not enough fresh stories found; check the feed warnings above.")
         return 1
     print("3/5 Writing summaries")
     method = "rule-based"
-    stories = [{"rank": i, "headline": short(c["title"]), "spoken": write_spoken(c), "source": c["source"],
-                "link": c["link"], "watched": c["watched"]} for i, c in enumerate(choose(cands), 1)]
+    stories = []
+    for i, c in enumerate(choose(cands), 1):
+        lines = summarise(c, fetch_article(c["link"]))
+        stories.append({"rank": i, "headline": short(c["title"]), "lines": lines, "spoken": write_spoken(c, lines),
+                        "source": c["source"], "link": c["link"], "watched": c["watched"]})
     label = f"{now:%A} {now.day} {now:%B}"
 
     print("4/5 Alexa feed + 5/5 phone")
