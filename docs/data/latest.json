@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-12",
+ "stories": [
+  {
+   "rank": 1,
+   "headline": "Interest rates close to a ‘good place’, says Bank of England economist",
+   "spoken": "Interest rates close to a ‘good place’, says Bank of England economist. Interest rates close to a ‘good place’, says Bank of England economist The Times.",
+   "source": "David Smith (Sunday Times)",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3B2UlpSajlmV251dnRraHducWhyUHp6NzNDb0V1ZXpENGU1N1BoalZRRDM0bGVBWU5RYXNpd0VFX0JWcWRxUE96UEdDa2FBVVRTX0xGdjAxNFVoeUYxdEUzRVR6bGh3NkNQT3Y4MGxFdjU3aFBCZ0RwMk8xMnVQVlF4X2lxN1V5ckpTUWhPT1ZiNDNfWTFIVHB0dUgxOW5SYTV3eUtFQQ?oc=5",
+   "watched": true
+  },
+  {
+   "rank": 2,
+   "headline": "Podcast 101: Public control: why, what and how?",
+   "spoken": "Podcast 101: Public control: why, what and how. The government wants more public control. To translate this political ambition into concrete decisions, it needs to ask these three fundamental questions: why more public control, what sort of public control, and how can this be done?",
+   "source": "Dieter Helm",
+   "link": "https://dieterhelm.co.uk/helm-talks/podcast-101-public-control-why-what-and-how/",
+   "watched": true
+  },
+  {
+   "rank": 3,
+   "headline": "Preparing Your Portfolio for a Cyberattack: Merryn Talks Money",
+   "spoken": "Preparing Your Portfolio for a Cyberattack: Merryn Talks Money. Preparing Your Portfolio for a Cyberattack: Merryn Talks Money Bloomberg.",
+   "source": "Dieter Helm (in the news)",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1BFaTRycE5UNVZBZW5nS0ZBLThiYTJEZnZleHdNcVZhUlZrZnRYazZMUzJvZzF5aGlPXzJjczc2OGhxZjE3emxackQyaFFKT1R6UTU2UGZHdVVwQWpiS0puUUxKbDBRanVBSXFZWWU3N2hqVExndWNhZkVmSVIwbTYyZUJhMy1TcUVneHp1ZUFYdE44SmlqZmJZUk5XbElWVmhLX0wzOXZnbnFxNnFRYmg5dUtaNGVUU2NwZ0Y2NV9qSlR3N1cwcWd3?oc=5",
+   "watched": true
+  }
+ ],
+ "run": {
+  "at": "09:14",
+  "feeds_ok": 8,
+  "feeds_total": 11,
+  "feeds_failed": [
+   "Guardian Business",
+   "Guardian Stock markets",
+   "David Smith (EconomicsUK)"
+  ],
+  "items": 36,
+  "candidates": 12,
+  "method": "rule-based",
+  "phone": "failed",
+  "alexa": "feed updated"
+ }
+}
