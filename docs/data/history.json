@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-13",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Is AI destroying jobs? There’s another silent killer",
+    "lines": [
+     "There’s another silent killer The Times"
+    ],
+    "spoken": "Is AI destroying jobs? There’s another silent killer. There’s another silent killer The Times",
+    "source": "David Smith (Sunday Times)",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM25OdE5CMG9ub0xTRmlhdXFHTng0T3JIWmhGTklOUWJxX2Ywc0h0WDJWck5rYnU4d3pTNTVKM1ZaZmhCWVphLWt1VGNieVVZSGZTX0ZpaDFNWnVvM2ZtNTBBQV9UMWhQajhuTmtpSVM0MEVFR2thOVhBRU1kX3ctSHFJbG9ITFZxZ25oVXNWelBMajVQZEpRbjFFRFM?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+    "lines": [
+     "The chaotic day that shows Britain’s electricity grid is spiralling out of control The Telegraph"
+    ],
+    "spoken": "The chaotic day that shows Britain’s electricity grid is spiralling out of control. The chaotic day that shows Britain’s electricity grid is spiralling out of control The Telegraph",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2QzMVdYN2JZcXBDUFJ5OWxTbzNaaW1PM1VuUWlhOXRqY1ZLdGo5TGYtV19OeXBTOHNmdWRaN19mN25uVU5ZMUVkUUtzaGprdmR2VWNPbTllbHkyMGlfU3F2ZFVGU3dHdFpuV3dKRVBweGQwWTRlOFQ5R1MtcWpBMmVsMlRjRFdo?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 3,
+    "headline": "NESO – an accident waiting to happen (revised and updated)",
+    "lines": [
+     "We now know that the electricity system back in July, when I wrote this paper,[1] was very close to failure, a state of affairs that should not have.",
+     "One of the two (alongside its aim to build the 1,500,000 houses by 2030 too), was to be a central pillar of the burst of economic growth promised."
+    ],
+    "spoken": "NESO – an accident waiting to happen (revised and updated). We now know that the electricity system back in July, when I wrote this paper,[1] was very close to failure, a state of affairs that should not have. One of the two (alongside its aim to build the 1,500,000 houses by 2030 too), was to be a central pillar of the burst of economic growth promised.",
+    "source": "Dieter Helm",
+    "link": "https://dieterhelm.co.uk/energy-climate/energy/neso-an-accident-waiting-to-happen-revised-and-updated/",
+    "watched": true
+   }
+  ],
+  "run": {
+   "at": "07:28",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 21,
+   "candidates": 12,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-12",
   "stories": [
    {
