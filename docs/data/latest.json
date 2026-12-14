@@ -1,43 +1,44 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "stories": [
   {
    "rank": 1,
-   "headline": "Is AI destroying jobs? There’s another silent killer",
+   "headline": "Higher interest rates are not the Bank of England’s fault",
    "lines": [
-    "There’s another silent killer The Times"
+    "Higher interest rates are not the Bank of England’s fault The Times"
    ],
-   "spoken": "Is AI destroying jobs? There’s another silent killer. There’s another silent killer The Times",
+   "spoken": "Higher interest rates are not the Bank of England’s fault. Higher interest rates are not the Bank of England’s fault The Times",
    "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM25OdE5CMG9ub0xTRmlhdXFHTng0T3JIWmhGTklOUWJxX2Ywc0h0WDJWck5rYnU4d3pTNTVKM1ZaZmhCWVphLWt1VGNieVVZSGZTX0ZpaDFNWnVvM2ZtNTBBQV9UMWhQajhuTmtpSVM0MEVFR2thOVhBRU1kX3ctSHFJbG9ITFZxZ25oVXNWelBMajVQZEpRbjFFRFM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlhZjR4WTIxVnNldE43VTB5SHI4RFhQRVNhZFZjXzVmNGNXUHl2RTBqcnYwdXZxcXhXakdGTUlyV2JiWFlNdUItb3E2SUZlcVBvQUhxWF9udVI0SXIyTDdFLUVqME9vMlhtX0R1ZUFYUW5UUTktNFhUamk2THBwcURkSjZ3bUtxc1ozem1WVVFvX0dvd3hoQXlyZGthWnJzbS1YUHJYdUFrdWs0Y0plMlJuUHdTbkhvZlE?oc=5",
    "watched": true
   },
   {
    "rank": 2,
-   "headline": "The chaotic day that shows Britain’s electricity grid is spiralling out of control",
+   "headline": "How we can fix our sky-high electricity prices",
    "lines": [
-    "The chaotic day that shows Britain’s electricity grid is spiralling out of control The Telegraph"
+    "How we can fix our sky-high electricity prices The Times"
    ],
-   "spoken": "The chaotic day that shows Britain’s electricity grid is spiralling out of control. The chaotic day that shows Britain’s electricity grid is spiralling out of control The Telegraph",
+   "spoken": "How we can fix our sky-high electricity prices. How we can fix our sky-high electricity prices The Times",
    "source": "Dieter Helm (in the news)",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2QzMVdYN2JZcXBDUFJ5OWxTbzNaaW1PM1VuUWlhOXRqY1ZLdGo5TGYtV19OeXBTOHNmdWRaN19mN25uVU5ZMUVkUUtzaGprdmR2VWNPbTllbHkyMGlfU3F2ZFVGU3dHdFpuV3dKRVBweGQwWTRlOFQ5R1MtcWpBMmVsMlRjRFdo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWN3M3ZyOU4xQ1pGeklpd0JDVGE3QjhwM3F5a1pqaUtjZGdNRjRwMVdUejhMTTMwOUdEbTNtWV8zZE9nQndDRTN1UjBiR2lNYWdISGxQYjE3emJyUFlDTjRIcUV1ZU9sb3BIWUtlYlFkOGxCc3hFTEd6VTQxdE9FM09NR1lFbmRRTW1yZ1dobjZ4bGQ0V0Jj?oc=5",
    "watched": true
   },
   {
    "rank": 3,
-   "headline": "NESO – an accident waiting to happen (revised and updated)",
+   "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
    "lines": [
-    "We now know that the electricity system back in July, when I wrote this paper,[1] was very close to failure, a state of affairs that should not have.",
-    "One of the two (alongside its aim to build the 1,500,000 houses by 2030 too), was to be a central pillar of the burst of economic growth promised."
+    "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "Technology of Business Africa Business Paths to Success BP agrees $3.6bn deal to exit North Sea after 60 years Image source, Getty Images By Peter H.",
+    "BP's North Sea business has five production hubs - two in the central North Sea and three west of Shetland - and employs about 1,100 people."
    ],
-   "spoken": "NESO – an accident waiting to happen (revised and updated). We now know that the electricity system back in July, when I wrote this paper,[1] was very close to failure, a state of affairs that should not have. One of the two (alongside its aim to build the 1,500,000 houses by 2030 too), was to be a central pillar of the burst of economic growth promised.",
-   "source": "Dieter Helm",
-   "link": "https://dieterhelm.co.uk/energy-climate/energy/neso-an-accident-waiting-to-happen-revised-and-updated/",
-   "watched": true
+   "spoken": "BP agrees 3.6 billion dollars deal to exit North Sea after 60 years. The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry. Technology of Business Africa Business Paths to Success BP agrees 3.6 billion dollars deal to exit North Sea after 60 years Image source, Getty Images By Peter H. BP's North Sea business has five production hubs - two in the central North Sea and three west of Shetland - and employs about 1,100 people.",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "watched": false
   }
  ],
  "run": {
-  "at": "07:28",
+  "at": "07:39",
   "feeds_ok": 8,
   "feeds_total": 11,
   "feeds_failed": [
