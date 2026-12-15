@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-15",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "New workers’ rights lead to Christmas job cuts",
+    "lines": [
+     "New workers’ rights lead to Christmas job cuts The Times"
+    ],
+    "spoken": "New workers’ rights lead to Christmas job cuts. New workers’ rights lead to Christmas job cuts The Times",
+    "source": "David Smith (Sunday Times)",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXJfV3JkVjBtVUM3UzdGZGhWTGpwZGR2ZXJGRklxUjFkeEI1WFNRN1FWd0poR0Q2ZXhXbHVKQXFmRktRaVpEOG00ZEJxeVJkVzROaWZETHdqY1lHc2ttOXZkSHR2ZkFSRGUyUjBpdHdHZ3dWOHEwVEk3SDVzV3dVcnV5bXRQTnUzVnVqb25haVJZRHIzU2hPNm5HU05icmw0R0toOXFVbGlZUlE?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "How secure is Britain’s food supply?",
+    "lines": [
+     "How secure is Britain’s food supply?"
+    ],
+    "spoken": "How secure is Britain’s food supply. How secure is Britain’s food supply?",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tSmtmVHdvMjhjMHZhUFVSRVdkeFNScmo2MkpZRG9EczFfWjZobnhTdzFFUElfV3ZibVAydE43U1VSQ09JRXc4MGlvYVhGSkVrMzMzWlBBUmxsUzdvSE15aA?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 3,
+    "headline": "US signs trade deals with Vietnam and India at G20",
+    "lines": [
+     "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+     "The signing, but Trump said it was worth \"at least $500 billion\", and included Indian purchases of new Boeing aircraft.",
+     "The negotiations played out, which includes the approval of a $916m (Â£713m) Trump Tower project in Hanoi, the capital."
+    ],
+    "spoken": "US signs trade deals with Vietnam and India at G20. Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace. The signing, but Trump said it was worth \"at least 500 billion dollars\", and included Indian purchases of new Boeing aircraft. The negotiations played out, which includes the approval of a 916 million dollars (Â713 million pounds) Trump Tower project in Hanoi, the capital.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "07:19",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 38,
+   "candidates": 12,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-14",
   "stories": [
    {

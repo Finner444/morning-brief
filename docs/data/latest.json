@@ -1,44 +1,44 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "stories": [
   {
    "rank": 1,
-   "headline": "Higher interest rates are not the Bank of England’s fault",
+   "headline": "New workers’ rights lead to Christmas job cuts",
    "lines": [
-    "Higher interest rates are not the Bank of England’s fault The Times"
+    "New workers’ rights lead to Christmas job cuts The Times"
    ],
-   "spoken": "Higher interest rates are not the Bank of England’s fault. Higher interest rates are not the Bank of England’s fault The Times",
+   "spoken": "New workers’ rights lead to Christmas job cuts. New workers’ rights lead to Christmas job cuts The Times",
    "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlhZjR4WTIxVnNldE43VTB5SHI4RFhQRVNhZFZjXzVmNGNXUHl2RTBqcnYwdXZxcXhXakdGTUlyV2JiWFlNdUItb3E2SUZlcVBvQUhxWF9udVI0SXIyTDdFLUVqME9vMlhtX0R1ZUFYUW5UUTktNFhUamk2THBwcURkSjZ3bUtxc1ozem1WVVFvX0dvd3hoQXlyZGthWnJzbS1YUHJYdUFrdWs0Y0plMlJuUHdTbkhvZlE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXJfV3JkVjBtVUM3UzdGZGhWTGpwZGR2ZXJGRklxUjFkeEI1WFNRN1FWd0poR0Q2ZXhXbHVKQXFmRktRaVpEOG00ZEJxeVJkVzROaWZETHdqY1lHc2ttOXZkSHR2ZkFSRGUyUjBpdHdHZ3dWOHEwVEk3SDVzV3dVcnV5bXRQTnUzVnVqb25haVJZRHIzU2hPNm5HU05icmw0R0toOXFVbGlZUlE?oc=5",
    "watched": true
   },
   {
    "rank": 2,
-   "headline": "How we can fix our sky-high electricity prices",
+   "headline": "How secure is Britain’s food supply?",
    "lines": [
-    "How we can fix our sky-high electricity prices The Times"
+    "How secure is Britain’s food supply?"
    ],
-   "spoken": "How we can fix our sky-high electricity prices. How we can fix our sky-high electricity prices The Times",
+   "spoken": "How secure is Britain’s food supply. How secure is Britain’s food supply?",
    "source": "Dieter Helm (in the news)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWN3M3ZyOU4xQ1pGeklpd0JDVGE3QjhwM3F5a1pqaUtjZGdNRjRwMVdUejhMTTMwOUdEbTNtWV8zZE9nQndDRTN1UjBiR2lNYWdISGxQYjE3emJyUFlDTjRIcUV1ZU9sb3BIWUtlYlFkOGxCc3hFTEd6VTQxdE9FM09NR1lFbmRRTW1yZ1dobjZ4bGQ0V0Jj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tSmtmVHdvMjhjMHZhUFVSRVdkeFNScmo2MkpZRG9EczFfWjZobnhTdzFFUElfV3ZibVAydE43U1VSQ09JRXc4MGlvYVhGSkVrMzMzWlBBUmxsUzdvSE15aA?oc=5",
    "watched": true
   },
   {
    "rank": 3,
-   "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "headline": "US signs trade deals with Vietnam and India at G20",
    "lines": [
-    "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-    "Technology of Business Africa Business Paths to Success BP agrees $3.6bn deal to exit North Sea after 60 years Image source, Getty Images By Peter H.",
-    "BP's North Sea business has five production hubs - two in the central North Sea and three west of Shetland - and employs about 1,100 people."
+    "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+    "The signing, but Trump said it was worth \"at least $500 billion\", and included Indian purchases of new Boeing aircraft.",
+    "The negotiations played out, which includes the approval of a $916m (Â£713m) Trump Tower project in Hanoi, the capital."
    ],
-   "spoken": "BP agrees 3.6 billion dollars deal to exit North Sea after 60 years. The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry. Technology of Business Africa Business Paths to Success BP agrees 3.6 billion dollars deal to exit North Sea after 60 years Image source, Getty Images By Peter H. BP's North Sea business has five production hubs - two in the central North Sea and three west of Shetland - and employs about 1,100 people.",
+   "spoken": "US signs trade deals with Vietnam and India at G20. Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace. The signing, but Trump said it was worth \"at least 500 billion dollars\", and included Indian purchases of new Boeing aircraft. The negotiations played out, which includes the approval of a 916 million dollars (Â713 million pounds) Trump Tower project in Hanoi, the capital.",
    "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
    "watched": false
   }
  ],
  "run": {
-  "at": "07:39",
+  "at": "07:19",
   "feeds_ok": 8,
   "feeds_total": 11,
   "feeds_failed": [
@@ -46,7 +46,7 @@
    "Guardian Stock markets",
    "David Smith (EconomicsUK)"
   ],
-  "items": 21,
+  "items": 38,
   "candidates": 12,
   "method": "rule-based",
   "phone": "sent to phone",
