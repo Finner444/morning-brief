@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-16",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Podcast 102: How do we fix Britain’s energy mess?",
+    "lines": [
+     "Another round of short-term fixes."
+    ],
+    "spoken": "Podcast 102: How do we fix Britain’s energy mess. Another round of short-term fixes.",
+    "source": "Dieter Helm",
+    "link": "https://dieterhelm.co.uk/helm-talks/podcast-102-how-do-we-fix-britains-energy-mess/",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "Europe’s banks measure up to America’s better than you might think",
+    "lines": [
+     "Their Wall St envy is misplaced"
+    ],
+    "spoken": "Europe’s banks measure up to America’s better than you might think. Their Wall St envy is misplaced",
+    "source": "The Economist: Finance & economics",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+    "watched": false
+   },
+   {
+    "rank": 3,
+    "headline": "Preparing Your Portfolio for a Cyberattack: Merryn Talks Money",
+    "lines": [
+     "Preparing Your Portfolio for a Cyberattack: Merryn Talks Money Bloomberg"
+    ],
+    "spoken": "Preparing Your Portfolio for a Cyberattack: Merryn Talks Money. Preparing Your Portfolio for a Cyberattack: Merryn Talks Money Bloomberg",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkFWd0RNUnl5Y0NiZnhNSFpERVNuVXZDZXE2cEllYXlpcVJ2dUVrWktjR3VUbHd0cml1cC1xd284XzFrSE5TV1ppc20td3VURHF1UnpFSWF0UDZ4bmMzUzZvdDJ2UzZXd0hmVkEwMzNDUmlZWVVob0FPdVM3djBUc1ZLSWtiREZSN2JLOVU4VmVwMmZfV3h3R3oyMm9aMVE0VjhuZlpidEZxWHM4MnpUSFUyXzJnQQ?oc=5",
+    "watched": true
+   }
+  ],
+  "run": {
+   "at": "06:20",
+   "feeds_ok": 7,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)",
+    "David Smith (Sunday Times)"
+   ],
+   "items": 47,
+   "candidates": 12,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-15",
   "stories": [
    {
