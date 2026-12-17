@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-17",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Pound hits 20-month low as flat inflation clouds rate rise outlook",
+    "lines": [
+     "Pound hits 20-month low as flat inflation clouds rate rise outlook The Times"
+    ],
+    "spoken": "Pound hits 20-month low as flat inflation clouds rate rise outlook. Pound hits 20-month low as flat inflation clouds rate rise outlook The Times",
+    "source": "David Smith (Sunday Times)",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdS1FVERGMWhXQ21kN2RtMGdIckVFbTZnOUxSa3BSNTlHRF9kX1pnUU81X2JtMnA0aGYyREEyOTZhcHM5VFFUTHhmaXkxY1NVWkhYNkdxUVItSVV4VktxYTM1MDZiSG12NnJWSXRveWtOQ1JpV2hkQjMyM3JmdHQ3cmVuMTIwNW5rZGJ5aWphcERFREc1Y3NqNFdZYkJOeDNzanU0eVMzUi1lR3h6eVVwNmZlSGJqamc5T2Nza2tIRmQzX2xHU0hj?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "A Christmas Carol for Congress: Three Ghosts, One Electric Bill",
+    "lines": [
+     "A Christmas Carol for Congress: Three Ghosts, One Electric Bill RealClearEnergy"
+    ],
+    "spoken": "A Christmas Carol for Congress: Three Ghosts, One Electric Bill. A Christmas Carol for Congress: Three Ghosts, One Electric Bill RealClearEnergy",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUDBjNW5GU1ZnYzJVSi1EaXBOZ2ViUGVGVHoyVU1HZkZ1amoyUjNsR1pkUGc0TkZMdDBTVi1MZEZMeWJVRlJWUkYycWk0Z3RhUGowTzlHbXA5UWg2YXRmZHZ1dGN2ZnFaV1BLUHdDR0dES3g4T1BwbXNIMHhubGs2UWFLYTVIdkhaSzRoQ195UWJqWjktV0tKSDlEdXQyT3NjakdJQzI1SHdkVEVVMnlIYS1SeF9rNVh1SlZiaUNVSWVKQlF3TlBnRnItSUE?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 3,
+    "headline": "Interest rate vote on knife-edge ahead of decision",
+    "lines": [
+     "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+     "Expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards.",
+     "Chief economist at Capital Economics, said a rate rise to 4.25% remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6% in November."
+    ],
+    "spoken": "Interest rate vote on knife-edge ahead of decision. Most analysts expect rates to be raised from 4 per cent to 4.25 per cent on Thursday but a rise is not nailed on. Expecting a pre-Christmas hike in the UK's base rate from 4 per cent to 4.25 per cent, which influences the rates set by banks and other lenders for mortgages, loans, credit cards. Chief economist at Capital Economics, said a rate rise to 4.25 per cent remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6 per cent in November.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:22",
+   "feeds_ok": 7,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)",
+    "Dieter Helm"
+   ],
+   "items": 57,
+   "candidates": 12,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-16",
   "stories": [
    {
