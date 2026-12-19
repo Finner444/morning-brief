@@ -1,42 +1,44 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "stories": [
   {
    "rank": 1,
-   "headline": "Interest rates should rise, says Times shadow MPC",
+   "headline": "Unfair dismissal change is employers’ biggest fear from Labour agenda",
    "lines": [
-    "Interest rates should rise, says Times shadow MPC The Times"
+    "Unfair dismissal change is employers’ biggest fear from Labour agenda The Times"
    ],
-   "spoken": "Interest rates should rise, says Times shadow MPC. Interest rates should rise, says Times shadow MPC The Times",
+   "spoken": "Unfair dismissal change is employers’ biggest fear from Labour agenda. Unfair dismissal change is employers’ biggest fear from Labour agenda The Times",
    "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYkotalpFWW5ubFJUV2RUTGtUbW8tT1BJMEotczBhTFdfY1lVTUlPWkxTRElzdTlrNEtoTHIxQXZiWlQwdWhTMWFRZ01jWHBoZnFxX1dVRjctZFRNc2hQU3hsd3I4NWFzSDhzdU9COTJuNzk3Nk9qdkExUVFOY1ZrdnNpMDFVYkxyUC03QXI4NzJDaUVXQkpmaGdYS3ZnYXp0UGJjR0YtcS1yRnZKcC1j?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW9nS2dsdzRaZVdDVF95Skw0cUxMU0NsQTJLZEVkRjNCZk5yWVhUWDJYSnFCUHhBZHZRbFZyS1RJN2h4cURULUcyN3lTdGlwR2dsbFBDaWFOTEZMZl9NLUxRZ2EzZjZWU013SVFPZzRqRU5yd1RNaE1lZTcwNXNTTmMyTUVNZ0dCMVRaRTJ0aDkzY3AtTUk3eE1sNXZodkwtN0hNaFB6WlVZN0Q3a19GbHVTaXo?oc=5",
    "watched": true
   },
   {
    "rank": 2,
-   "headline": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "headline": "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill",
    "lines": [
-    "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-    "The Bank moves its base rate up and down in order to keep UK inflation - the rate at which prices are increasing - at or near 2%.",
-    "The first increase for more than three years, from 3.75% to 4%, came in November 2026, and was followed by a hold in December."
+    "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill Orlando Sentinel"
    ],
-   "spoken": "What's happening to UK interest rates and what does it mean for mortgages. The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions. The Bank moves its base rate up and down in order to keep UK inflation - the rate at which prices are increasing - at or near 2 per cent. The first increase for more than three years, from 3.75 per cent to 4 per cent, came in November 2026, and was followed by a hold in December.",
-   "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "watched": false
+   "spoken": "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill. Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill Orlando Sentinel",
+   "source": "Dieter Helm (in the news)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbERNNDFSTl81aExNZUYxLU12cGxMRkJYMTVudWJ2Qy0xVGttekttNjAtaF9jQzFTdllGX0NMQXV3dWMyaU9hdkJGbEpQWTdHMzZ1SlQ4NDA4aFZ3aGFvazVQcDlaNFU5SGZFdndRazN1b3M0bXVrVlZpQUhmUVp3dTZZX3VGeTF1OFFEX2VuaEE4MjRqcldEeFpEYWFfQW9MWkF3OGF3TXNyd3JSeEI1M2tkblFmMDQ?oc=5",
+   "watched": true
   },
   {
    "rank": 3,
-   "headline": "AI will redraw the boundaries of companies",
-   "lines": [],
-   "spoken": "AI will redraw the boundaries of companies.",
-   "source": "The Economist: Finance & economics",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+   "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "lines": [
+    "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "The BoJ, which raised its policy rate to 1.5% from 1.25%, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates.",
+    "Raising the rate since 2024, when it stood at minus 0.1%, and has since hiked rates seven times in an effort to reach a level closer to other."
+   ],
+   "spoken": "Japan lifts interest rate again, ending the year with most hikes since 1989. The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation. The BoJ, which raised its policy rate to 1.5 per cent from 1.25 per cent, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates. Raising the rate since 2024, when it stood at minus 0.1 per cent, and has since hiked rates seven times in an effort to reach a level closer to other.",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
    "watched": false
   }
  ],
  "run": {
-  "at": "06:17",
+  "at": "06:11",
   "feeds_ok": 8,
   "feeds_total": 11,
   "feeds_failed": [
@@ -44,7 +46,7 @@
    "Guardian Stock markets",
    "David Smith (EconomicsUK)"
   ],
-  "items": 67,
+  "items": 35,
   "candidates": 12,
   "method": "rule-based",
   "phone": "sent to phone",

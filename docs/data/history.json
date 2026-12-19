@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-19",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Unfair dismissal change is employers’ biggest fear from Labour agenda",
+    "lines": [
+     "Unfair dismissal change is employers’ biggest fear from Labour agenda The Times"
+    ],
+    "spoken": "Unfair dismissal change is employers’ biggest fear from Labour agenda. Unfair dismissal change is employers’ biggest fear from Labour agenda The Times",
+    "source": "David Smith (Sunday Times)",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcW9nS2dsdzRaZVdDVF95Skw0cUxMU0NsQTJLZEVkRjNCZk5yWVhUWDJYSnFCUHhBZHZRbFZyS1RJN2h4cURULUcyN3lTdGlwR2dsbFBDaWFOTEZMZl9NLUxRZ2EzZjZWU013SVFPZzRqRU5yd1RNaE1lZTcwNXNTTmMyTUVNZ0dCMVRaRTJ0aDkzY3AtTUk3eE1sNXZodkwtN0hNaFB6WlVZN0Q3a19GbHVTaXo?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill",
+    "lines": [
+     "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill Orlando Sentinel"
+    ],
+    "spoken": "Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill. Guest Commentary: Congress’ Christmas Carol: Three ghosts, one electric bill Orlando Sentinel",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbERNNDFSTl81aExNZUYxLU12cGxMRkJYMTVudWJ2Qy0xVGttekttNjAtaF9jQzFTdllGX0NMQXV3dWMyaU9hdkJGbEpQWTdHMzZ1SlQ4NDA4aFZ3aGFvazVQcDlaNFU5SGZFdndRazN1b3M0bXVrVlZpQUhmUVp3dTZZX3VGeTF1OFFEX2VuaEE4MjRqcldEeFpEYWFfQW9MWkF3OGF3TXNyd3JSeEI1M2tkblFmMDQ?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 3,
+    "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "lines": [
+     "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+     "The BoJ, which raised its policy rate to 1.5% from 1.25%, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates.",
+     "Raising the rate since 2024, when it stood at minus 0.1%, and has since hiked rates seven times in an effort to reach a level closer to other."
+    ],
+    "spoken": "Japan lifts interest rate again, ending the year with most hikes since 1989. The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation. The BoJ, which raised its policy rate to 1.5 per cent from 1.25 per cent, is in the midst of moving away from a decades-long strategy of holding ultra low interest rates. Raising the rate since 2024, when it stood at minus 0.1 per cent, and has since hiked rates seven times in an effort to reach a level closer to other.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:11",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 35,
+   "candidates": 12,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-18",
   "stories": [
    {
