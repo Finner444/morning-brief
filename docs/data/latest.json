@@ -1,42 +1,42 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "stories": [
   {
    "rank": 1,
-   "headline": "Beware of politicians who say they will cut public spending",
+   "headline": "John Healey handed pre-Christmas boost by sharp drop in gilt yields",
    "lines": [
-    "Beware of politicians who say they will cut public spending The Times"
+    "John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times"
    ],
-   "spoken": "Beware of politicians who say they will cut public spending. Beware of politicians who say they will cut public spending The Times",
+   "spoken": "John Healey handed pre-Christmas boost by sharp drop in gilt yields. John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times",
    "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWdEZ3B2dDRYUC1iWGdxMlk0TXBJY2VOWTRHTUJkbjBvM2FDSjI1NDdVNi00aTJJMWpWdnJXVzdsbEpPRnhNZzMzTzh3ZzRCZm9xd29FRVByRlFUOUFZZVd1VWsybVZYTWlQek5nOGY3TGo1ZjhpdERnYUczeHNiOVZCbXRCTFppY290M05ocjlzcFd3MDlkQ1VaaEUtMlRvYWhteGpmWUhNaFNQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmo3dk9CWnhZRVFkLVhxTU90TDVNaGh0OXF6M0lnV0dydm1yVk11dTBaSWN3YWlRSk9tLUQ2TU5jV1dZMjZ1TVI3ejhUUUU4YjdIWUxpbndZRjRPTmI4eTMxY2lldmV3ZVg3Sy01NUJDZmQ5TER4TXVLMTVvR3hGUllFbXdyb1J4eHlHT1JBRjdTMFBFeDdmT3lqQl9aMUxlRFFTMWg1QUlNNlRTYU9JQTBHOHFHdVltX25IOVVocWFiRk42MER1NQ?oc=5",
    "watched": true
   },
   {
    "rank": 2,
-   "headline": "Fix our weak growth trend or face a gloomy ten-year outlook",
+   "headline": "Which economy did best in 2026?",
    "lines": [
-    "Fix our weak growth trend or face a gloomy ten-year outlook The Times"
+    "Our coveted gong considers GDP, stock-market returns, inflation and jobs"
    ],
-   "spoken": "Fix our weak growth trend or face a gloomy ten-year outlook. Fix our weak growth trend or face a gloomy ten-year outlook The Times",
-   "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQU5FQmIwNTdCRXZSZWdNOXAtRFBISlpDOTBGaUNfb2wzT01TRllOaGl4SWJQMUhIR2ZIekk3REFsNlZRa3FfRWRzWkY2N2k0aVd0QmcwaEJURkQzck02TmphWDFKdUlFbkU1U2M0Ui0wMzBPMWZTR1QzbGppcWVTenREb3JxbDdrRmx5c0hTelp2UlNfaExTb2lMUEJZVlhnYVB0MnhfUTc?oc=5",
-   "watched": true
+   "spoken": "Which economy did best in 2026. Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+   "source": "The Economist: Finance & economics",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+   "watched": false
   },
   {
    "rank": 3,
-   "headline": "Checks and Balance newsletter: Ski school for senators",
+   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
    "lines": [
-    "Charlotte Howard, our US editor, on what lawmakers can learn from a family trip to the slopes"
+    "From keeping labels intact to avoiding online scammers, experts share their tips."
    ],
-   "spoken": "Checks and Balance newsletter: Ski school for senators. Charlotte Howard, our US editor, on what lawmakers can learn from a family trip to the slopes",
-   "source": "The Economist: Latest",
-   "link": "https://www.economist.com/united-states/2026/12/19/checks-and-balance-newsletter-ski-school-for-senators",
+   "spoken": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents. From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "source": "BBC Business",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
    "watched": false
   }
  ],
  "run": {
-  "at": "06:11",
+  "at": "06:36",
   "feeds_ok": 8,
   "feeds_total": 11,
   "feeds_failed": [
@@ -44,8 +44,8 @@
    "Guardian Stock markets",
    "David Smith (EconomicsUK)"
   ],
-  "items": 17,
-  "candidates": 5,
+  "items": 20,
+  "candidates": 7,
   "method": "rule-based",
   "phone": "sent to phone",
   "alexa": "feed updated"

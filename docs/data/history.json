@@ -1,5 +1,58 @@
 [
  {
+  "date": "2026-12-21",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "John Healey handed pre-Christmas boost by sharp drop in gilt yields",
+    "lines": [
+     "John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times"
+    ],
+    "spoken": "John Healey handed pre-Christmas boost by sharp drop in gilt yields. John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times",
+    "source": "David Smith (Sunday Times)",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmo3dk9CWnhZRVFkLVhxTU90TDVNaGh0OXF6M0lnV0dydm1yVk11dTBaSWN3YWlRSk9tLUQ2TU5jV1dZMjZ1TVI3ejhUUUU4YjdIWUxpbndZRjRPTmI4eTMxY2lldmV3ZVg3Sy01NUJDZmQ5TER4TXVLMTVvR3hGUllFbXdyb1J4eHlHT1JBRjdTMFBFeDdmT3lqQl9aMUxlRFFTMWg1QUlNNlRTYU9JQTBHOHFHdVltX25IOVVocWFiRk42MER1NQ?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "Which economy did best in 2026?",
+    "lines": [
+     "Our coveted gong considers GDP, stock-market returns, inflation and jobs"
+    ],
+    "spoken": "Which economy did best in 2026. Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+    "source": "The Economist: Finance & economics",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+    "watched": false
+   },
+   {
+    "rank": 3,
+    "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "lines": [
+     "From keeping labels intact to avoiding online scammers, experts share their tips."
+    ],
+    "spoken": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents. From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:36",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 20,
+   "candidates": 7,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-20",
   "stories": [
    {
