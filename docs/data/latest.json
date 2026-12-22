@@ -1,42 +1,42 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "stories": [
   {
    "rank": 1,
-   "headline": "John Healey handed pre-Christmas boost by sharp drop in gilt yields",
+   "headline": "World Society of Sustainable Energy Technologies (WSSET) podcast",
    "lines": [
-    "John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times"
+    "Talking to WSSET about climate realism, and why facing the facts about energy matters more than optimism or pessimism."
    ],
-   "spoken": "John Healey handed pre-Christmas boost by sharp drop in gilt yields. John Healey handed pre-Christmas boost by sharp drop in gilt yields The Times",
-   "source": "David Smith (Sunday Times)",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMmo3dk9CWnhZRVFkLVhxTU90TDVNaGh0OXF6M0lnV0dydm1yVk11dTBaSWN3YWlRSk9tLUQ2TU5jV1dZMjZ1TVI3ejhUUUU4YjdIWUxpbndZRjRPTmI4eTMxY2lldmV3ZVg3Sy01NUJDZmQ5TER4TXVLMTVvR3hGUllFbXdyb1J4eHlHT1JBRjdTMFBFeDdmT3lqQl9aMUxlRFFTMWg1QUlNNlRTYU9JQTBHOHFHdVltX25IOVVocWFiRk42MER1NQ?oc=5",
+   "spoken": "World Society of Sustainable Energy Technologies (WSSET) podcast. Talking to WSSET about climate realism, and why facing the facts about energy matters more than optimism or pessimism.",
+   "source": "Dieter Helm",
+   "link": "https://dieterhelm.co.uk/publications/world-society-of-sustainable-energy-technologies-wsset-podcast/",
    "watched": true
   },
   {
    "rank": 2,
-   "headline": "Which economy did best in 2026?",
+   "headline": "How private credit toughed out its annus horribilis",
    "lines": [
-    "Our coveted gong considers GDP, stock-market returns, inflation and jobs"
+    "Rising defaults threaten a sequel"
    ],
-   "spoken": "Which economy did best in 2026. Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+   "spoken": "How private credit toughed out its annus horribilis. Rising defaults threaten a sequel",
    "source": "The Economist: Finance & economics",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
    "watched": false
   },
   {
    "rank": 3,
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "headline": "US passes bill to ban prediction market bets on death and war",
    "lines": [
-    "From keeping labels intact to avoiding online scammers, experts share their tips."
+    "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
    ],
-   "spoken": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents. From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "spoken": "US passes bill to ban prediction market bets on death and war. Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
    "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "watched": false
   }
  ],
  "run": {
-  "at": "06:36",
+  "at": "06:26",
   "feeds_ok": 8,
   "feeds_total": 11,
   "feeds_failed": [
@@ -44,8 +44,8 @@
    "Guardian Stock markets",
    "David Smith (EconomicsUK)"
   ],
-  "items": 20,
-  "candidates": 7,
+  "items": 31,
+  "candidates": 9,
   "method": "rule-based",
   "phone": "sent to phone",
   "alexa": "feed updated"
