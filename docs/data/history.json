@@ -1,5 +1,61 @@
 [
  {
+  "date": "2026-12-23",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Why TV prices are beating inflation",
+    "lines": [
+     "When most things are getting more expensive, televisions have become better value.",
+     "Bloomberg via Getty Images Image caption, TV prices fell by 18% on average between 2021 and 2025.",
+     "Globally, TV prices fell by 18% on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia."
+    ],
+    "spoken": "Why TV prices are beating inflation. When most things are getting more expensive, televisions have become better value. Bloomberg via Getty Images Image caption, TV prices fell by 18 per cent on average between 2021 and 2025. Globally, TV prices fell by 18 per cent on average between 2021 and 2025, says Matthew Rubin, research manager for TV Set Research at Omdia.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   },
+   {
+    "rank": 2,
+    "headline": "Off the Charts newsletter: The year in eight charts",
+    "lines": [
+     "Alex Selby-Boothroyd, head of data journalism, on The Economist‘s most striking charts in 2026"
+    ],
+    "spoken": "Off the Charts newsletter: The year in eight charts. Alex Selby-Boothroyd, head of data journalism, on The Economist‘s most striking charts in 2026",
+    "source": "The Economist: Latest",
+    "link": "https://www.economist.com/graphic-detail/2026/12/22/off-the-charts-newsletter-the-year-in-eight-charts",
+    "watched": false
+   },
+   {
+    "rank": 3,
+    "headline": "How much money does the UK government borrow, and why does it matter?",
+    "lines": [
+     "The UK government borrows to fund day-to-day spending as well as long-term infrastructure projects.",
+     "Government borrowing was Â£8.7bn in November, according to the latest data from the Office for National Statistics (ONS), down Â£1.1bn from the same month last year."
+    ],
+    "spoken": "How much money does the UK government borrow, and why does it matter. The UK government borrows to fund day-to-day spending as well as long-term infrastructure projects. Government borrowing was Â8.7 billion pounds in November, according to the latest data from the Office for National Statistics (ONS), down Â1.1 billion pounds from the same month last year.",
+    "source": "BBC Economy",
+    "link": "https://www.bbc.co.uk/news/articles/c4g2rky498wo?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:28",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 32,
+   "candidates": 9,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-22",
   "stories": [
    {
