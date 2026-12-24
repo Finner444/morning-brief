@@ -1,5 +1,58 @@
 [
  {
+  "date": "2026-12-24",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "US and China agree to extend trade truce by six months",
+    "lines": [
+     "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    ],
+    "spoken": "US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   },
+   {
+    "rank": 2,
+    "headline": "Who was the best CEO of 2026?",
+    "lines": [
+     "We assess the world’s top-performing chief executives"
+    ],
+    "spoken": "Who was the best CEO of 2026. We assess the world’s top-performing chief executives",
+    "source": "The Economist: Business",
+    "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+    "watched": false
+   },
+   {
+    "rank": 3,
+    "headline": "How Iraq’s new strongman is gaining from America’s war with Iran",
+    "lines": [
+     "Donald Trump is puffing up the prime minister."
+    ],
+    "spoken": "How Iraq’s new strongman is gaining from America’s war with Iran. Donald Trump is puffing up the prime minister.",
+    "source": "The Economist: Latest",
+    "link": "https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:27",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 19,
+   "candidates": 7,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-23",
   "stories": [
    {
