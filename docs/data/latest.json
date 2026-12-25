@@ -1,50 +1,54 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "stories": [
   {
    "rank": 1,
-   "headline": "US and China agree to extend trade truce by six months",
+   "headline": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "lines": [
-    "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "Imperial Brands set to leave UK stock market in Â£30bn takeover Image source.",
+    "Companies, has said it is \"minded\" to accept a Â£30bn takeover offer from a US and Japanese consortium."
    ],
-   "spoken": "US and China agree to extend trade truce by six months. The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "spoken": "Tobacco giant Imperial Brands set to leave UK stock market in 30 billion pounds takeover. Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100. Imperial Brands set to leave UK stock market in Â30 billion pounds takeover Image source. Companies, has said it is \"minded\" to accept a Â30 billion pounds takeover offer from a US and Japanese consortium.",
    "source": "BBC Business",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
    "watched": false
   },
   {
    "rank": 2,
-   "headline": "Who was the best CEO of 2026?",
+   "headline": "Another Money Talks Christmas quiz",
    "lines": [
-    "We assess the world’s top-performing chief executives"
+    "Our podcast on markets, the economy and business."
    ],
-   "spoken": "Who was the best CEO of 2026. We assess the world’s top-performing chief executives",
-   "source": "The Economist: Business",
-   "link": "https://www.economist.com/business/2026/12/23/who-was-the-best-ceo-of-2026",
+   "spoken": "Another Money Talks Christmas quiz. Our podcast on markets, the economy and business.",
+   "source": "The Economist: Latest",
+   "link": "https://www.economist.com/podcasts/2026/12/24/another-money-talks-christmas-quiz",
    "watched": false
   },
   {
    "rank": 3,
-   "headline": "How Iraq’s new strongman is gaining from America’s war with Iran",
+   "headline": "Chris Mason: How a chart about disposable income helps explain politics now",
    "lines": [
-    "Donald Trump is puffing up the prime minister."
+    "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+    "The 1960s weren't quite so good with the growth over the 10 years about 20%."
    ],
-   "spoken": "How Iraq’s new strongman is gaining from America’s war with Iran. Donald Trump is puffing up the prime minister.",
-   "source": "The Economist: Latest",
-   "link": "https://www.economist.com/middle-east-and-africa/2026/12/23/how-iraqs-new-strongman-is-gaining-from-americas-war-with-iran",
+   "spoken": "Chris Mason: How a chart about disposable income helps explain politics now. A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years. The 1960s weren't quite so good with the growth over the 10 years about 20 per cent.",
+   "source": "BBC Economy",
+   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
    "watched": false
   }
  ],
  "run": {
-  "at": "06:27",
-  "feeds_ok": 8,
+  "at": "06:30",
+  "feeds_ok": 7,
   "feeds_total": 11,
   "feeds_failed": [
    "Guardian Business",
    "Guardian Stock markets",
-   "David Smith (EconomicsUK)"
+   "David Smith (EconomicsUK)",
+   "Dieter Helm (in the news)"
   ],
-  "items": 19,
+  "items": 20,
   "candidates": 7,
   "method": "rule-based",
   "phone": "sent to phone",
