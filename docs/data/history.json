@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-26",
+  "stories": [
+   {
+    "rank": 1,
+    "headline": "Reform is right about renewables",
+    "lines": [
+     "Reform is right about renewables The Critic"
+    ],
+    "spoken": "Reform is right about renewables. Reform is right about renewables The Critic",
+    "source": "Dieter Helm (in the news)",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5Q2NWdTNwMlIzdGlFQWt5VWY0eWVOTV9fQlV5eUtLUmllajJiNmgzOGJkbW1iLTZfdkxJWnRJU0x2OXhidF9EWGlpUG94NFluRlRwVXdmb0lOOHlVUVZEOGpnLWc4RmFR?oc=5",
+    "watched": true
+   },
+   {
+    "rank": 2,
+    "headline": "China warns of global economic chaos over US chip law",
+    "lines": [
+     "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "Beijing controls global supplies with around 90% of refining capacity and has used them as leverage in trade talks in the past."
+    ],
+    "spoken": "China warns of global economic chaos over US chip law. Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\". Beijing controls global supplies with around 90 per cent of refining capacity and has used them as leverage in trade talks in the past.",
+    "source": "BBC Business",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "watched": false
+   },
+   {
+    "rank": 3,
+    "headline": "How fast do you lose fitness?",
+    "lines": [
+     "Gym rats seem to have it better than cardio nuts"
+    ],
+    "spoken": "How fast do you lose fitness. Gym rats seem to have it better than cardio nuts",
+    "source": "The Economist: Latest",
+    "link": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+    "watched": false
+   }
+  ],
+  "run": {
+   "at": "06:15",
+   "feeds_ok": 8,
+   "feeds_total": 11,
+   "feeds_failed": [
+    "Guardian Business",
+    "Guardian Stock markets",
+    "David Smith (EconomicsUK)"
+   ],
+   "items": 7,
+   "candidates": 3,
+   "method": "rule-based",
+   "phone": "sent to phone",
+   "alexa": "feed updated"
+  }
+ },
+ {
   "date": "2026-12-25",
   "stories": [
    {
